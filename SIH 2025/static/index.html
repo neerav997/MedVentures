@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MedAid Prototype</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+    <!-- Navbar -->
+    <header class="bg-white shadow sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-blue-600">MedAid</h1>
+            <nav class="hidden md:flex space-x-6">
+                <a href="/" class="hover:text-blue-600">Home</a>
+                <a href="/doctors" class="hover:text-blue-600">Doctors</a>
+                <a href="/bookings" class="hover:text-blue-600">Bookings</a>
+                <a href="#contact" class="hover:text-blue-600">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-blue-600 to-indigo-600 text-white">
+        <div class="max-w-7xl mx-auto px-6 py-20 text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold">Your Health, Simplified</h2>
+            <p class="mt-4 text-lg md:text-xl text-blue-100">
+                MedAid helps you connect with doctors, assess risks, and book consultations seamlessly.
+            </p>
+            <div class="mt-8 space-x-4">
+                <a href="/doctors"
+                    class="bg-white text-blue-600 px-6 py-3 rounded-lg font-medium shadow hover:bg-gray-100">Find a
+                    Doctor</a>
+                <a href="/bookings"
+                    class="bg-blue-500 text-white px-6 py-3 rounded-lg font-medium shadow hover:bg-blue-700">View
+                    Bookings</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="max-w-7xl mx-auto px-6 py-16 grid gap-8 md:grid-cols-3">
+        <div class="bg-white p-8 rounded-2xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-semibold text-blue-600">🩺 Doctor Directory</h3>
+            <p class="mt-3 text-gray-600">Browse available doctors, check their specialties, and connect with verified
+                professionals.</p>
+            <a href="/doctors" class="mt-4 inline-block text-blue-500 hover:underline">View Doctors →</a>
+        </div>
+
+        <div class="bg-white p-8 rounded-2xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-semibold text-blue-600">📊 Risk Prediction</h3>
+            <p class="mt-3 text-gray-600">AI-assisted and rule-based triage helps you understand your health risks
+                quickly and safely.</p>
+            <a href="/predict" class="mt-4 inline-block text-blue-500 hover:underline">Try Prediction →</a>
+        </div>
+
+        <div class="bg-white p-8 rounded-2xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-semibold text-blue-600">📅 Easy Booking</h3>
+            <p class="mt-3 text-gray-600">Book consultations online and manage your upcoming appointments in one place.
+            </p>
+            <a href="/bookings" class="mt-4 inline-block text-blue-500 hover:underline">View Bookings →</a>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="bg-blue-50 py-16 text-center">
+        <h2 class="text-3xl font-bold text-gray-800">Start your health journey with MedAid</h2>
+        <p class="mt-3 text-gray-600">Accessible, reliable, and built for your peace of mind.</p>
+        <a href="/doctors"
+            class="mt-6 inline-block bg-blue-600 text-white px-8 py-3 rounded-lg shadow hover:bg-blue-700">Get
+            Started</a>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-900 text-gray-400 py-10 mt-16">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-8">
+            <div>
+                <h3 class="text-xl font-bold text-white">MedAid Prototype</h3>
+                <p class="mt-2 text-gray-400">Built with ❤️ using FastAPI & TailwindCSS.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-semibold">Contact</h4>
+                <p class="mt-2">Email: support@medaid.test</p>
+                <p>Phone: +91-9876543210</p>
+            </div>
+        </div>
+        <div class="mt-8 text-center text-gray-500 text-sm">
+            &copy; 2025 MedAid Prototype. All rights reserved.
+        </div>
+    </footer>
+</body>
+
+</html>
